@@ -5,7 +5,7 @@ Copy the prompt below into your agent. It authorizes installation and connection
 ```text
 Install and connect the complete Assimilate software stack for this machine:
 
-- Main skill: https://github.com/Kian-hdr/assimilate/tree/main/skills/assimilate
+- Main skill: https://github.com/Kian-hdr/assimilate-skill/tree/main/skills/assimilate
 - REA software and bundled reverse-engineer-anything skill: https://github.com/morluto/rea
 - Official Ghidra software: https://github.com/NationalSecurityAgency/ghidra
 - Community Ghidra headless skill: https://github.com/mitsuhiko/agent-stuff/tree/0865c849befd2021490679f96a8dee58c84ac857/skills/ghidra
@@ -14,7 +14,7 @@ Use Assimilate as the main skill. When I say "Assimilate software", it should se
 
 1. Inspect first. Read the Assimilate README, full skill, investigation adapter and docs/rea-setup.md. Check installed versions, the actual agent host, skill directories and relevant configuration. Inspect upstream instructions and scripts before running them. Preserve existing installations and unrelated settings. Reuse a compatible working stack; prepare recoverable backups before replacing meaningful files. Do not downgrade an existing stack merely to match these examples.
 
-2. Install Assimilate with the host's supported skill installer. For Codex, resolve its installed skill-installer helper and use repository Kian-hdr/assimilate, path skills/assimilate. Install the Ghidra skill alongside it using repository mitsuhiko/agent-stuff, ref 0865c849befd2021490679f96a8dee58c84ac857, path skills/ghidra. Set ASSIMILATE_GHIDRA_SKILL_DIR if the host uses different skill roots. Ensure both Ghidra shell scripts are executable. Retain that upstream commit's Apache-2.0 LICENSE beside the Ghidra skill. It is a community skill, not an NSA-authored skill.
+2. Install Assimilate with the host's supported skill installer. For Codex, resolve its installed skill-installer helper and use repository Kian-hdr/assimilate-skill, path skills/assimilate. Install the Ghidra skill alongside it using repository mitsuhiko/agent-stuff, ref 0865c849befd2021490679f96a8dee58c84ac857, path skills/ghidra. Set ASSIMILATE_GHIDRA_SKILL_DIR if the host uses different skill roots. Ensure both Ghidra shell scripts are executable. Retain that upstream commit's Apache-2.0 LICENSE beside the Ghidra skill. It is a community skill, not an NSA-authored skill.
 
 3. Install the runtime and engine. The tested baseline is rea-agents@6.8.0 with its bundled reverse-engineer-anything skill v49, Ghidra 12.1.4 and full OpenJDK 21. REA6.8.0 requires Node ^22.23.4 || ^24.22.1 || >=26.12.1. If Node/npm is missing or unsupported, install a compatible runtime through the platform's supported package manager or official distribution. On macOS with Homebrew, use brew install ghidra openjdk@21, then npm install --global rea-agents@6.8.0 when no suitable REA is installed. Verify the version Homebrew supplies against REA's actual supported Ghidra versions. If incompatible, use the official pinned Ghidra12.1.4 release ZIP and SHA-256 documented in docs/rea-setup.md, rather than changing version requirements. On another platform, follow the selected release's supported installation route and verify its native decompiler and full JDK compatibility. Keep runtime and bundled skill aligned; never install REA's repository-main skill over an older runtime independently.
 

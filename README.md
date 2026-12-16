@@ -7,29 +7,29 @@ Assimilate examines a codebase, tool, skill, document, or workflow, identifies w
 **Skill version:** 0.3.1 · **License:** MIT · **Host:** Codex skills, with ordinary file, search, shell, browser, and test tools as needed.
 
 <p align="center">
-<a href="https://github.com/Kian-hdr/assimilate/releases/download/v0.3.1/assimilate_0.3.1.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
+<a href="https://github.com/Kian-hdr/assimilate-skill/releases/download/v0.3.1/assimilate_0.3.1.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
 </p>
 
-[skill ZIP · v0.3.1](https://github.com/Kian-hdr/assimilate/releases/download/v0.3.1/assimilate_0.3.1.zip)
+[skill ZIP · v0.3.1](https://github.com/Kian-hdr/assimilate-skill/releases/download/v0.3.1/assimilate_0.3.1.zip)
 
-[Release notes](https://github.com/Kian-hdr/assimilate/releases/tag/v0.3.1)
+[Release notes](https://github.com/Kian-hdr/assimilate-skill/releases/tag/v0.3.1)
 
 ## Install
 
 For the complete software-analysis stack, copy the [full setup prompt](SETUP-PROMPT.md) into your agent. It installs and connects **Assimilate**, **REA and its matching skill**, **Ghidra**, and the **Ghidra headless skill**, then verifies both routes. The tested baseline is Codex on macOS.
 
 ```text
-Read https://github.com/Kian-hdr/assimilate/blob/main/SETUP-PROMPT.md
+Read https://github.com/Kian-hdr/assimilate-skill/blob/main/SETUP-PROMPT.md
 and carry out the complete Assimilate, REA and Ghidra setup described there.
 ```
 
-For Assimilate alone, use your supported skill installer with repository `Kian-hdr/assimilate` and path `skills/assimilate`. [Setup details](docs/rea-setup.md) distinguish the engine, supporting skills, CLI environment and live MCP registration.
+For Assimilate alone, use your supported skill installer with repository `Kian-hdr/assimilate-skill` and path `skills/assimilate`. [Setup details](docs/rea-setup.md) distinguish the engine, supporting skills, CLI environment and live MCP registration.
 
 The standard Codex skill installer accepts:
 
 ```bash
 python3 "${CODEX_HOME:-$HOME/.codex}/skills/.system/skill-installer/scripts/install-skill-from-github.py" \
-  --repo Kian-hdr/assimilate --path skills/assimilate
+  --repo Kian-hdr/assimilate-skill --path skills/assimilate
 ```
 
 Resolve the installed helper's location first. If `CODEX_HOME` is unset, Codex normally uses `~/.codex`; the helper refuses to overwrite an existing destination. The installed skill becomes available on the next turn. Other agent hosts can adapt the Markdown workflow, but this repository supplies Codex UI metadata and does not claim compatibility with every host.
